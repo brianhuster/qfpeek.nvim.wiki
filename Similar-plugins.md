@@ -1,0 +1,2 @@
+- https://github.com/AndrewRadev/quickpeek.vim
+- https://github.com/r0nsha/qfpreview.nvim
